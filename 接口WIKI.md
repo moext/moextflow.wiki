@@ -51,6 +51,514 @@ noauth
 ```javascript
 暂无后执行脚本
 ```
+## /moextflow/ops
+```text
+流程干预模块
+```
+#### Header参数
+参数名 | 示例值 | 参数描述
+--- | --- | ---
+暂无参数
+#### Query参数
+参数名 | 示例值 | 参数描述
+--- | --- | ---
+暂无参数
+#### Body参数
+参数名 | 示例值 | 参数描述
+--- | --- | ---
+暂无参数
+#### 认证方式
+```text
+noauth
+```
+#### 预执行脚本
+```javascript
+暂无预执行脚本
+```
+#### 后执行脚本
+```javascript
+暂无后执行脚本
+```
+## /moextflow/ops/listOpsFlowPage
+```text
+流程干预列表分页查询
+```
+#### 接口状态
+> 已完成
+
+#### 接口URL
+> http://localhost:8085/ops/listOpsFlowPage
+
+#### 请求方式
+> POST
+
+#### Content-Type
+> json
+
+#### 请求Body参数
+```javascript
+{
+	"flowNo": "peng",
+	"pageNum": 1,
+	"pageSize": 10,
+  "taskId": "8eebe8ca-c4a0-11ed-bde0-387a0ee276e2",
+  "procInsId": "8ee7076a-c4a0-11ed-bde0-387a0ee276e2",
+  "currentTaskUser":"peng1",
+  "applyUserId":"pengpeng",
+  "processTitle":"试流程",
+  "procDefKey":"testP",
+  "beginDate":1679042937999,
+  "endDate":1679042939999
+}
+```
+参数名 | 示例值 | 参数类型 | 是否必填 | 参数描述
+--- | --- | --- | --- | ---
+flowNo | peng | String | 是 | 流水号
+pageNum | 1 | Integer | 是 | 页码
+pageSize | 10 | Integer | 是 | 每页大小
+taskId | 8eebe8ca-c4a0-11ed-bde0-387a0ee276e2 | String | 是 | -
+procInsId | 8ee7076a-c4a0-11ed-bde0-387a0ee276e2 | String | 是 | -
+currentTaskUser | peng1 | String | 是 | -
+applyUserId | pengpeng | String | 是 | -
+processTitle | 试流程 | String | 是 | -
+procDefKey | testP | String | 是 | -
+beginDate | 1679042937999 | Integer | 是 | -
+endDate | 1679042939999 | Integer | 是 | -
+#### 认证方式
+```text
+noauth
+```
+#### 预执行脚本
+```javascript
+暂无预执行脚本
+```
+#### 后执行脚本
+```javascript
+暂无后执行脚本
+```
+#### 成功响应示例
+```javascript
+{
+	"code": 0,
+	"message": "success",
+	"data": {
+		"size": 10,
+		"numberOfElements": 10,
+		"number": 1,
+		"totalPages": 53,
+		"totalElements": 528,
+		"content": [
+			{
+				"taskId": "98ce8c03-c7be-11ed-9970-387a0ee276e2",
+				"taskDefKey": "usertask222",
+				"taskDefName": "User Task222",
+				"processInstanceId": "8ee7076a-c4a0-11ed-bde0-387a0ee276e2",
+				"approveId": null,
+				"taskCreateTime": 1679385693974,
+				"currentTask": null,
+				"currentOperator": "peng1",
+				"status": null,
+				"owner": null,
+				"taskName": "User Task222",
+				"priority": 50,
+				"dueDate": null,
+				"currentOperatorName": null,
+				"processDefinitionName": "测试流程标题",
+				"processDefinitionId": "testProcess:5:a4cbc91e-bbfa-11ed-b3c7-387a0ee276e2",
+				"initiator": "pengpeng",
+				"procDefKey": "testProcess"
+			},
+			{
+				"taskId": "8eebe8c9-c4a0-11ed-bde0-387a0ee276e2",
+				"taskDefKey": "usertask222",
+				"taskDefName": "User Task222",
+				"processInstanceId": "8ee6e04a-c4a0-11ed-bde0-387a0ee276e2",
+				"approveId": null,
+				"taskCreateTime": 1679042938999,
+				"currentTask": null,
+				"currentOperator": "peng1",
+				"status": null,
+				"owner": null,
+				"taskName": "User Task222",
+				"priority": 50,
+				"dueDate": null,
+				"currentOperatorName": null,
+				"processDefinitionName": "测试流程标题",
+				"processDefinitionId": "testProcess:5:a4cbc91e-bbfa-11ed-b3c7-387a0ee276e2",
+				"initiator": "pengpeng",
+				"procDefKey": "testProcess"
+			},
+			{
+				"taskId": "8eebe8c8-c4a0-11ed-bde0-387a0ee276e2",
+				"taskDefKey": "usertask222",
+				"taskDefName": "User Task222",
+				"processInstanceId": "8ee7076b-c4a0-11ed-bde0-387a0ee276e2",
+				"approveId": null,
+				"taskCreateTime": 1679042938999,
+				"currentTask": null,
+				"currentOperator": "peng1",
+				"status": null,
+				"owner": null,
+				"taskName": "User Task222",
+				"priority": 50,
+				"dueDate": null,
+				"currentOperatorName": null,
+				"processDefinitionName": "测试流程标题",
+				"processDefinitionId": "testProcess:5:a4cbc91e-bbfa-11ed-b3c7-387a0ee276e2",
+				"initiator": "pengpeng",
+				"procDefKey": "testProcess"
+			},
+			{
+				"taskId": "8eebe8c7-c4a0-11ed-bde0-387a0ee276e2",
+				"taskDefKey": "usertask222",
+				"taskDefName": "User Task222",
+				"processInstanceId": "8ee70768-c4a0-11ed-bde0-387a0ee276e2",
+				"approveId": null,
+				"taskCreateTime": 1679042938999,
+				"currentTask": null,
+				"currentOperator": "peng1",
+				"status": null,
+				"owner": null,
+				"taskName": "User Task222",
+				"priority": 50,
+				"dueDate": null,
+				"currentOperatorName": null,
+				"processDefinitionName": "测试流程标题",
+				"processDefinitionId": "testProcess:5:a4cbc91e-bbfa-11ed-b3c7-387a0ee276e2",
+				"initiator": "pengpeng",
+				"procDefKey": "testProcess"
+			},
+			{
+				"taskId": "8ee9027e-c4a0-11ed-bde0-387a0ee276e2",
+				"taskDefKey": "usertask222",
+				"taskDefName": "User Task222",
+				"processInstanceId": "8ee49625-c4a0-11ed-bde0-387a0ee276e2",
+				"approveId": null,
+				"taskCreateTime": 1679042938980,
+				"currentTask": null,
+				"currentOperator": "peng1",
+				"status": null,
+				"owner": null,
+				"taskName": "User Task222",
+				"priority": 50,
+				"dueDate": null,
+				"currentOperatorName": null,
+				"processDefinitionName": "测试流程标题",
+				"processDefinitionId": "testProcess:5:a4cbc91e-bbfa-11ed-b3c7-387a0ee276e2",
+				"initiator": "pengpeng",
+				"procDefKey": "testProcess"
+			},
+			{
+				"taskId": "8ee9027a-c4a0-11ed-bde0-387a0ee276e2",
+				"taskDefKey": "usertask222",
+				"taskDefName": "User Task222",
+				"processInstanceId": "8ee4bd43-c4a0-11ed-bde0-387a0ee276e2",
+				"approveId": null,
+				"taskCreateTime": 1679042938980,
+				"currentTask": null,
+				"currentOperator": "peng1",
+				"status": null,
+				"owner": null,
+				"taskName": "User Task222",
+				"priority": 50,
+				"dueDate": null,
+				"currentOperatorName": null,
+				"processDefinitionName": "测试流程标题",
+				"processDefinitionId": "testProcess:5:a4cbc91e-bbfa-11ed-b3c7-387a0ee276e2",
+				"initiator": "pengpeng",
+				"procDefKey": "testProcess"
+			},
+			{
+				"taskId": "8ee90279-c4a0-11ed-bde0-387a0ee276e2",
+				"taskDefKey": "usertask222",
+				"taskDefName": "User Task222",
+				"processInstanceId": "8ee4bd44-c4a0-11ed-bde0-387a0ee276e2",
+				"approveId": null,
+				"taskCreateTime": 1679042938980,
+				"currentTask": null,
+				"currentOperator": "peng1",
+				"status": null,
+				"owner": null,
+				"taskName": "User Task222",
+				"priority": 50,
+				"dueDate": null,
+				"currentOperatorName": null,
+				"processDefinitionName": "测试流程标题",
+				"processDefinitionId": "testProcess:5:a4cbc91e-bbfa-11ed-b3c7-387a0ee276e2",
+				"initiator": "pengpeng",
+				"procDefKey": "testProcess"
+			},
+			{
+				"taskId": "8ee77bc4-c4a0-11ed-bde0-387a0ee276e2",
+				"taskDefKey": "usertask222",
+				"taskDefName": "User Task222",
+				"processInstanceId": "8ee2e849-c4a0-11ed-bde0-387a0ee276e2",
+				"approveId": null,
+				"taskCreateTime": 1679042938970,
+				"currentTask": null,
+				"currentOperator": "peng1",
+				"status": null,
+				"owner": null,
+				"taskName": "User Task222",
+				"priority": 50,
+				"dueDate": null,
+				"currentOperatorName": null,
+				"processDefinitionName": "测试流程标题",
+				"processDefinitionId": "testProcess:5:a4cbc91e-bbfa-11ed-b3c7-387a0ee276e2",
+				"initiator": "pengpeng",
+				"procDefKey": "testProcess"
+			},
+			{
+				"taskId": "8ee44800-c4a0-11ed-bde0-387a0ee276e2",
+				"taskDefKey": "usertask222",
+				"taskDefName": "User Task222",
+				"processInstanceId": "8ee028e4-c4a0-11ed-bde0-387a0ee276e2",
+				"approveId": null,
+				"taskCreateTime": 1679042938949,
+				"currentTask": null,
+				"currentOperator": "peng1",
+				"status": null,
+				"owner": null,
+				"taskName": "User Task222",
+				"priority": 50,
+				"dueDate": null,
+				"currentOperatorName": null,
+				"processDefinitionName": "测试流程标题",
+				"processDefinitionId": "testProcess:5:a4cbc91e-bbfa-11ed-b3c7-387a0ee276e2",
+				"initiator": "pengpeng",
+				"procDefKey": "testProcess"
+			},
+			{
+				"taskId": "8ee447ff-c4a0-11ed-bde0-387a0ee276e2",
+				"taskDefKey": "usertask222",
+				"taskDefName": "User Task222",
+				"processInstanceId": "8ee028e7-c4a0-11ed-bde0-387a0ee276e2",
+				"approveId": null,
+				"taskCreateTime": 1679042938949,
+				"currentTask": null,
+				"currentOperator": "peng1",
+				"status": null,
+				"owner": null,
+				"taskName": "User Task222",
+				"priority": 50,
+				"dueDate": null,
+				"currentOperatorName": null,
+				"processDefinitionName": "测试流程标题",
+				"processDefinitionId": "testProcess:5:a4cbc91e-bbfa-11ed-b3c7-387a0ee276e2",
+				"initiator": "pengpeng",
+				"procDefKey": "testProcess"
+			}
+		],
+		"first": true,
+		"last": false,
+		"extraMap": {}
+	}
+}
+```
+参数名 | 示例值 | 参数类型 | 参数描述
+--- | --- | --- | ---
+code | 0 | Integer | 响应码
+message | success | String | 响应消息
+data | - | Object | 内容
+data.size | 10 | Integer | 每页记录数
+data.numberOfElements | 10 | Integer | 记录总数
+data.number | 1 | Integer | 页码
+data.totalPages | 53 | Integer | 总页数
+data.totalElements | 528 | Integer | 总记录数
+data.content | - | Array | 数据
+data.content.taskId | 98ce8c03-c7be-11ed-9970-387a0ee276e2 | String | 任务ID
+data.content.taskDefKey | usertask222 | String | 节点任务标识
+data.content.taskDefName | User Task222 | String | 节点任务定义名称
+data.content.processInstanceId | 8ee7076a-c4a0-11ed-bde0-387a0ee276e2 | String | 流程实例ID
+data.content.approveId | null | Null | 
+data.content.taskCreateTime | 1679385693974 | Integer | 任务登陆时间
+data.content.currentTask | null | Null | 
+data.content.currentOperator | peng1 | String | 流程当前操作人
+data.content.status | null | Null | 
+data.content.owner | null | Null | 
+data.content.taskName | User Task222 | String | 任务名称
+data.content.priority | 50 | Integer | 
+data.content.dueDate | null | Null | 
+data.content.currentOperatorName | null | Null | 当前操作人姓名
+data.content.processDefinitionName | 测试流程标题 | String | 流程定义名称
+data.content.processDefinitionId | testProcess:5:a4cbc91e-bbfa-11ed-b3c7-387a0ee276e2 | String | 流程定义ID
+data.content.initiator | pengpeng | String | 流程发起人
+data.content.procDefKey | testProcess | String | 流程定义标识
+data.first | true | Boolean | 是否第一页
+data.last | false | Boolean | 是否最后一页
+data.extraMap | - | Object | 扩展字段
+## /moextflow/ops/listJumpNode
+```text
+可跳转节点列表查询
+
+说明：
+listJumpNode/${procInstId},procInsId为流程ID
+```
+#### 接口状态
+> 已完成
+
+#### 接口URL
+> http://localhost:8085/ops/listJumpNode/7fcfe4d7-c7cc-11ed-ad2d-387a0ee276e2
+
+#### 请求方式
+> GET
+
+#### Content-Type
+> json
+
+#### 请求Body参数
+```javascript
+
+```
+#### 认证方式
+```text
+noauth
+```
+#### 预执行脚本
+```javascript
+暂无预执行脚本
+```
+#### 后执行脚本
+```javascript
+暂无后执行脚本
+```
+#### 成功响应示例
+```javascript
+[
+	{
+		"taskDefName": "User Task1",
+		"taskDefKey": "usertask1",
+		"asignee": "pengpeng",
+		"startTime": 1679042938967,
+		"endTime": 1679042938999,
+		"durationInMillis": 32
+	},
+	{
+		"taskDefName": "User Task222",
+		"taskDefKey": "usertask222",
+		"asignee": "peng1",
+		"startTime": 1679042938999,
+		"endTime": null,
+		"durationInMillis": null
+	}
+]
+```
+参数名 | 示例值 | 参数类型 | 参数描述
+--- | --- | --- | ---
+taskDefName | User Task1 | String | 节点任务定义名称
+taskDefKey | usertask1 | String | 节点任务标识
+asignee | pengpeng | String | 处理人
+startTime | 1679042938967 | Integer | 开始时间
+endTime | 1679042938999 | Integer | 结束时间
+durationInMillis | 32 | Integer | 间隔时间
+## /moextflow/ops/jumpNode
+```text
+跳转到指定节点
+```
+#### 接口状态
+> 已完成
+
+#### 接口URL
+> http://localhost:8085/ops/jumpNode
+
+#### 请求方式
+> POST
+
+#### Content-Type
+> json
+
+#### 请求Body参数
+```javascript
+{
+	"flowNo": "123",
+	"procInsId": "8ee7076a-c4a0-11ed-bde0-387a0ee276e2",
+	"toTaskDefKey": "usertask1"
+}
+```
+参数名 | 示例值 | 参数类型 | 是否必填 | 参数描述
+--- | --- | --- | --- | ---
+flowNo | 123 | String | 是 | 流水号
+procInsId | 8ee7076a-c4a0-11ed-bde0-387a0ee276e2 | String | 是 | 流程实例ID
+toTaskDefKey | usertask1 | String | 是 | 目标任务定义标识
+#### 认证方式
+```text
+noauth
+```
+#### 预执行脚本
+```javascript
+暂无预执行脚本
+```
+#### 后执行脚本
+```javascript
+暂无后执行脚本
+```
+#### 成功响应示例
+```javascript
+{
+	"code": 0,
+	"message": "success",
+	"data": true
+}
+```
+参数名 | 示例值 | 参数类型 | 参数描述
+--- | --- | --- | ---
+code | 0 | Integer | 响应码
+message | success | String | 响应消息
+data | true | Boolean | 操作结果
+## /moextflow/ops/changeTaskAssignee
+```text
+指定任务处理人
+```
+#### 接口状态
+> 已完成
+
+#### 接口URL
+> http://localhost:8085/ops/changeTaskAssignee
+
+#### 请求方式
+> POST
+
+#### Content-Type
+> json
+
+#### 请求Body参数
+```javascript
+{
+	"flowNo": "123",
+	"taskId": "80ef8c7f-c7c9-11ed-8c9b-387a0ee276e2",
+    "assignee":"peng1"
+}
+```
+参数名 | 示例值 | 参数类型 | 是否必填 | 参数描述
+--- | --- | --- | --- | ---
+flowNo | 123 | String | 是 | 流水号
+taskId | 98ce8c03-c7be-11ed-9970-387a0ee276e2 | String | 是 | 任务ID
+assignee | peng1 | String | 是 | 指定处理人用户名
+#### 认证方式
+```text
+noauth
+```
+#### 预执行脚本
+```javascript
+暂无预执行脚本
+```
+#### 后执行脚本
+```javascript
+暂无后执行脚本
+```
+#### 成功响应示例
+```javascript
+{
+	"code": 0,
+	"message": "success",
+	"data": true
+}
+```
+参数名 | 示例值 | 参数类型 | 参数描述
+--- | --- | --- | ---
+code | 0 | Integer | 响应码
+message | success | String | 响应消息
+data | true | Boolean | 操作结果
 ## /moextflow/flow
 ```text
 流程模块
