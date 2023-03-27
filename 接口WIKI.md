@@ -559,6 +559,58 @@ noauth
 code | 0 | Integer | 响应码
 message | success | String | 响应消息
 data | true | Boolean | 操作结果
+## /moextflow/ops/convertToModel
+```text
+运行中的流程转换为模型
+```
+#### 接口状态
+> 已完成
+
+#### 接口URL
+> http://localhost:8085/ops/convertToModel
+
+#### 请求方式
+> POST
+
+#### Content-Type
+> json
+
+#### 请求Body参数
+```javascript
+{
+	"flowNo": "123",
+	"procDefId": "testProcess:5:a4cbc91e-bbfa-11ed-b3c7-387a0ee276e2"
+}
+```
+参数名 | 示例值 | 参数类型 | 是否必填 | 参数描述
+--- | --- | --- | --- | ---
+flowNo | 123 | String | 是 | 流水号
+procDefId | testProcess:5:a4cbc91e-bbfa-11ed-b3c7-387a0ee276e2 | String | 是 | 流程定义ID
+#### 认证方式
+```text
+noauth
+```
+#### 预执行脚本
+```javascript
+暂无预执行脚本
+```
+#### 后执行脚本
+```javascript
+暂无后执行脚本
+```
+#### 成功响应示例
+```javascript
+{
+	"code": 0,
+	"message": "success",
+	"data": true
+}
+```
+参数名 | 示例值 | 参数类型 | 参数描述
+--- | --- | --- | ---
+code | 0 | Integer | 响应码
+message | success | String | 响应消息
+data | true | Boolean | 操作结果
 ## /moextflow/flow
 ```text
 流程模块
@@ -2010,3 +2062,645 @@ noauth
 code | 0 | Integer | 响应码
 message | success | String | 响应消息
 data | true | Boolean | 内容
+## /moextflow/admin
+```text
+管理模块
+```
+#### Header参数
+参数名 | 示例值 | 参数描述
+--- | --- | ---
+暂无参数
+#### Query参数
+参数名 | 示例值 | 参数描述
+--- | --- | ---
+暂无参数
+#### Body参数
+参数名 | 示例值 | 参数描述
+--- | --- | ---
+暂无参数
+#### 认证方式
+```text
+noauth
+```
+#### 预执行脚本
+```javascript
+暂无预执行脚本
+```
+#### 后执行脚本
+```javascript
+暂无后执行脚本
+```
+## /moextflow/admin/model
+```text
+模型管理
+```
+#### Header参数
+参数名 | 示例值 | 参数描述
+--- | --- | ---
+暂无参数
+#### Query参数
+参数名 | 示例值 | 参数描述
+--- | --- | ---
+暂无参数
+#### Body参数
+参数名 | 示例值 | 参数描述
+--- | --- | ---
+暂无参数
+#### 认证方式
+```text
+noauth
+```
+#### 预执行脚本
+```javascript
+暂无预执行脚本
+```
+#### 后执行脚本
+```javascript
+暂无后执行脚本
+```
+## /moextflow/admin/model/listPage
+```text
+模型管理-分页条件查询
+```
+#### 接口状态
+> 已完成
+
+#### 接口URL
+> http://localhost:8085/flowadmin/model/listPage
+
+#### 请求方式
+> POST
+
+#### Content-Type
+> json
+
+#### 请求Body参数
+```javascript
+{
+	"flowNo": "peng",
+	"pageNum": 1,
+	"pageSize": 10,
+	"category": "work1"
+}
+```
+参数名 | 示例值 | 参数类型 | 是否必填 | 参数描述
+--- | --- | --- | --- | ---
+flowNo | peng | String | 是 | 流水号
+pageNum | 1 | Integer | 是 | 页码
+pageSize | 10 | Integer | 是 | 每页大小
+category | work1 | String | 否 | 模型分类
+#### 认证方式
+```text
+noauth
+```
+#### 预执行脚本
+```javascript
+暂无预执行脚本
+```
+#### 后执行脚本
+```javascript
+暂无后执行脚本
+```
+#### 成功响应示例
+```javascript
+{
+	"code": 0,
+	"message": "success",
+	"data": {
+		"size": 10,
+		"numberOfElements": 10,
+		"number": 1,
+		"totalPages": 2,
+		"totalElements": 13,
+		"content": [
+			{
+				"name": "测试模型1",
+				"key": "k14",
+				"category": "work1",
+				"createTime": 1679652895287,
+				"lastUpdateTime": 1679652938946,
+				"version": 3,
+				"metaInfo": "{\"name\":\"测试模型1\",\"revision\":3,\"description\":\"这是测试的模型\"}",
+				"deploymentId": null,
+				"editorSourceValueId": "b9340847-ca2c-11ed-9492-387a0ee276e2",
+				"editorSourceExtraValueId": null,
+				"tenantId": ""
+			},
+			{
+				"name": "测试模型1",
+				"key": "k13",
+				"category": "work1",
+				"createTime": 1679652892223,
+				"lastUpdateTime": 1679652892227,
+				"version": 1,
+				"metaInfo": "{\"name\":\"测试模型1\",\"revision\":1,\"description\":\"这是测试的模型\"}",
+				"deploymentId": null,
+				"editorSourceValueId": "b76059b5-ca2c-11ed-9492-387a0ee276e2",
+				"editorSourceExtraValueId": null,
+				"tenantId": ""
+			},
+			{
+				"name": "测试模型1",
+				"key": "k12",
+				"category": "work1",
+				"createTime": 1679652888605,
+				"lastUpdateTime": 1679652888610,
+				"version": 1,
+				"metaInfo": "{\"name\":\"测试模型1\",\"revision\":1,\"description\":\"这是测试的模型\"}",
+				"deploymentId": null,
+				"editorSourceValueId": "b53870a3-ca2c-11ed-9492-387a0ee276e2",
+				"editorSourceExtraValueId": null,
+				"tenantId": ""
+			},
+			{
+				"name": "测试模型1",
+				"key": "k11",
+				"category": "work1",
+				"createTime": 1679652885044,
+				"lastUpdateTime": 1679652885049,
+				"version": 1,
+				"metaInfo": "{\"name\":\"测试模型1\",\"revision\":1,\"description\":\"这是测试的模型\"}",
+				"deploymentId": null,
+				"editorSourceValueId": "b3191311-ca2c-11ed-9492-387a0ee276e2",
+				"editorSourceExtraValueId": null,
+				"tenantId": ""
+			},
+			{
+				"name": "测试模型1",
+				"key": "k10",
+				"category": "work1",
+				"createTime": 1679652881762,
+				"lastUpdateTime": 1679652881765,
+				"version": 1,
+				"metaInfo": "{\"name\":\"测试模型1\",\"revision\":1,\"description\":\"这是测试的模型\"}",
+				"deploymentId": null,
+				"editorSourceValueId": "b123f9cf-ca2c-11ed-9492-387a0ee276e2",
+				"editorSourceExtraValueId": null,
+				"tenantId": ""
+			},
+			{
+				"name": "测试模型1",
+				"key": "k9",
+				"category": "work1",
+				"createTime": 1679652876795,
+				"lastUpdateTime": 1679652876799,
+				"version": 1,
+				"metaInfo": "{\"name\":\"测试模型1\",\"revision\":1,\"description\":\"这是测试的模型\"}",
+				"deploymentId": null,
+				"editorSourceValueId": "ae2e396d-ca2c-11ed-9492-387a0ee276e2",
+				"editorSourceExtraValueId": null,
+				"tenantId": ""
+			},
+			{
+				"name": "测试模型1",
+				"key": "k8",
+				"category": "work1",
+				"createTime": 1679652872069,
+				"lastUpdateTime": 1679652872074,
+				"version": 1,
+				"metaInfo": "{\"name\":\"测试模型1\",\"revision\":1,\"description\":\"这是测试的模型\"}",
+				"deploymentId": null,
+				"editorSourceValueId": "ab5d3f1b-ca2c-11ed-9492-387a0ee276e2",
+				"editorSourceExtraValueId": null,
+				"tenantId": ""
+			},
+			{
+				"name": "测试模型1",
+				"key": "k7",
+				"category": "work1",
+				"createTime": 1679652867006,
+				"lastUpdateTime": 1679652867011,
+				"version": 1,
+				"metaInfo": "{\"name\":\"测试模型1\",\"revision\":1,\"description\":\"这是测试的模型\"}",
+				"deploymentId": null,
+				"editorSourceValueId": "a858b1a9-ca2c-11ed-9492-387a0ee276e2",
+				"editorSourceExtraValueId": null,
+				"tenantId": ""
+			},
+			{
+				"name": "测试模型1",
+				"key": "k6",
+				"category": "work1",
+				"createTime": 1679652863855,
+				"lastUpdateTime": 1679652863859,
+				"version": 1,
+				"metaInfo": "{\"name\":\"测试模型1\",\"revision\":1,\"description\":\"这是测试的模型\"}",
+				"deploymentId": null,
+				"editorSourceValueId": "a677bca7-ca2c-11ed-9492-387a0ee276e2",
+				"editorSourceExtraValueId": null,
+				"tenantId": ""
+			},
+			{
+				"name": "测试模型1",
+				"key": "k5",
+				"category": "work1",
+				"createTime": 1679652860166,
+				"lastUpdateTime": 1679652860170,
+				"version": 1,
+				"metaInfo": "{\"name\":\"测试模型1\",\"revision\":1,\"description\":\"这是测试的模型\"}",
+				"deploymentId": null,
+				"editorSourceValueId": "a444d715-ca2c-11ed-9492-387a0ee276e2",
+				"editorSourceExtraValueId": null,
+				"tenantId": ""
+			}
+		],
+		"first": true,
+		"last": false,
+		"extraMap": {}
+	}
+}
+```
+参数名 | 示例值 | 参数类型 | 参数描述
+--- | --- | --- | ---
+code | 0 | Integer | 响应码
+message | success | String | 响应消息
+data | - | Object | 内容
+data.size | 10 | Integer | 每页记录数
+data.numberOfElements | 10 | Integer | 记录总数
+data.number | 1 | Integer | 页码
+data.totalPages | 2 | Integer | 总页数
+data.totalElements | 13 | Integer | 总记录数
+data.content | - | Array | 数据
+data.content.name | 测试模型1 | String | 模型名称
+data.content.key | k14 | String | 模型标识
+data.content.category | work1 | String | 模型分类
+data.content.createTime | 1679652895287 | Integer | 创建时间
+data.content.lastUpdateTime | 1679652938946 | Integer | 最后更新时间
+data.content.version | 3 | Integer | 版本号
+data.content.metaInfo | {"name":"测试模型1","revision":3,"description":"这是测试的模型"} | String | 元数据
+data.content.deploymentId | null | Null | 
+data.content.editorSourceValueId | b9340847-ca2c-11ed-9492-387a0ee276e2 | String | 
+data.content.editorSourceExtraValueId | null | Null | 
+data.content.tenantId | - | String | 
+data.first | true | Boolean | 是否第一页
+data.last | false | Boolean | 是否最后一页
+data.extraMap | - | Object | 扩展字段
+## /moextflow/admin/model/saveOrUpdate
+```text
+创建或更新模型
+```
+#### 接口状态
+> 已完成
+
+#### 接口URL
+> http://localhost:8085/flowadmin/model/saveOrUpdate
+
+#### 请求方式
+> POST
+
+#### Content-Type
+> json
+
+#### 请求Body参数
+```javascript
+{
+  "flowNo": "1234",
+  "key": "k14",
+  "name": "测试模型1",
+  "category": "work1",
+  "description": "这是测试的模型"
+}
+```
+参数名 | 示例值 | 参数类型 | 是否必填 | 参数描述
+--- | --- | --- | --- | ---
+flowNo | 1234 | String | 是 | 流水号
+key | k3 | String | 是 | 模型标识
+name | 测试模型1 | String | 是 | 模型名称
+category | work1 | String | 是 | 模型分类
+description | 这是测试的模型 | String | 是 | 描述
+#### 认证方式
+```text
+noauth
+```
+#### 预执行脚本
+```javascript
+暂无预执行脚本
+```
+#### 后执行脚本
+```javascript
+暂无后执行脚本
+```
+#### 成功响应示例
+```javascript
+{
+	"code": 0,
+	"message": "success",
+	"data": true
+}
+```
+参数名 | 示例值 | 参数类型 | 参数描述
+--- | --- | --- | ---
+code | 0 | Integer | 响应码
+message | success | String | 响应消息
+data | true | Boolean | 操作结果
+## /moextflow/admin/model/delete
+```text
+删除模型
+```
+#### 接口状态
+> 已完成
+
+#### 接口URL
+> http://localhost:8085/flowadmin/model/delete
+
+#### 请求方式
+> POST
+
+#### Content-Type
+> json
+
+#### 请求Body参数
+```javascript
+{
+  "flowNo": "peng",
+  "id": "b93344f6-ca2c-11ed-9492-387a0ee276e2"
+}
+```
+参数名 | 示例值 | 参数类型 | 是否必填 | 参数描述
+--- | --- | --- | --- | ---
+flowNo | peng | String | 是 | 流水号
+id | 3ff9f007-ca12-11ed-a478-387a0ee276e2 | String | 是 | 模型ID
+#### 认证方式
+```text
+noauth
+```
+#### 预执行脚本
+```javascript
+暂无预执行脚本
+```
+#### 后执行脚本
+```javascript
+暂无后执行脚本
+```
+#### 成功响应示例
+```javascript
+{
+	"code": 0,
+	"message": "success",
+	"data": true
+}
+```
+参数名 | 示例值 | 参数类型 | 参数描述
+--- | --- | --- | ---
+code | 0 | Integer | 响应码
+message | success | String | 响应消息
+data | true | Boolean | 内容
+## /moextflow/admin/model/deploy
+```text
+部署模型
+说明：部署指定模型
+```
+#### 接口状态
+> 已完成
+
+#### 接口URL
+> http://localhost:8085/flowadmin/model/deploy
+
+#### 请求方式
+> POST
+
+#### Content-Type
+> json
+
+#### 请求Body参数
+```javascript
+{
+  "flowNo": "peng",
+  "id": "5c5242d0-ca2c-11ed-9492-387a0ee276e2"
+}
+```
+参数名 | 示例值 | 参数类型 | 是否必填 | 参数描述
+--- | --- | --- | --- | ---
+flowNo | peng | String | 是 | 流水号
+id | 5c5242d0-ca2c-11ed-9492-387a0ee276e2 | String | 是 | 模型ID
+#### 认证方式
+```text
+noauth
+```
+#### 预执行脚本
+```javascript
+暂无预执行脚本
+```
+#### 后执行脚本
+```javascript
+暂无后执行脚本
+```
+#### 成功响应示例
+```javascript
+{
+	"code": 0,
+	"message": "success",
+	"data": true
+}
+```
+参数名 | 示例值 | 参数类型 | 参数描述
+--- | --- | --- | ---
+code | 0 | Integer | 响应码
+message | success | String | 响应消息
+data | true | Boolean | 操作结果
+## /moextflow/admin/model/deployUpdated
+```text
+部署所有更新模型
+说明：部署所有更新过但未部署的模型
+```
+#### 接口状态
+> 已完成
+
+#### 接口URL
+> http://localhost:8085/flowadmin/model/deployUpdated
+
+#### 请求方式
+> POST
+
+#### Content-Type
+> none
+
+#### 认证方式
+```text
+noauth
+```
+#### 预执行脚本
+```javascript
+暂无预执行脚本
+```
+#### 后执行脚本
+```javascript
+暂无后执行脚本
+```
+#### 成功响应示例
+```javascript
+{
+	"code": 0,
+	"message": "success",
+	"data": true
+}
+```
+参数名 | 示例值 | 参数类型 | 参数描述
+--- | --- | --- | ---
+code | 0 | Integer | 响应码
+message | success | String | 响应消息
+data | true | Boolean | 操作结果
+## /moextflow/admin/model/export
+```text
+导出模型
+说明：/export/${modelId}, modelId=模型ID，直接响应文件
+```
+#### 接口状态
+> 已完成
+
+#### 接口URL
+> http://localhost:8085/flowadmin/model/export/b75fbd74-ca2c-11ed-9492-387a0ee276e2
+
+#### 请求方式
+> GET
+
+#### Content-Type
+> json
+
+#### 请求Body参数
+```javascript
+
+```
+#### 认证方式
+```text
+noauth
+```
+#### 预执行脚本
+```javascript
+暂无预执行脚本
+```
+#### 后执行脚本
+```javascript
+暂无后执行脚本
+```
+## /moextflow/admin/model/exportAll
+```text
+导出所有模型
+
+说明：导出所有的模型为一个二进制文件，直接响应文件
+```
+#### 接口状态
+> 已完成
+
+#### 接口URL
+> http://localhost:8085/flowadmin/model/exportAll
+
+#### 请求方式
+> GET
+
+#### Content-Type
+> json
+
+#### 请求Body参数
+```javascript
+
+```
+#### 认证方式
+```text
+noauth
+```
+#### 预执行脚本
+```javascript
+暂无预执行脚本
+```
+#### 后执行脚本
+```javascript
+暂无后执行脚本
+```
+## /moextflow/admin/model/updateCategory
+```text
+更新模型分类
+```
+#### 接口状态
+> 已完成
+
+#### 接口URL
+> http://localhost:8085/flowadmin/model/updateCategory
+
+#### 请求方式
+> POST
+
+#### Content-Type
+> json
+
+#### 请求Body参数
+```javascript
+{
+  "flowNo": "peng",
+  "id": "5c5242d0-ca2c-11ed-9492-387a0ee276e2",
+  "category": "work2"
+}
+```
+参数名 | 示例值 | 参数类型 | 是否必填 | 参数描述
+--- | --- | --- | --- | ---
+category | work3 | String | 是 | 新分类
+#### 认证方式
+```text
+noauth
+```
+#### 预执行脚本
+```javascript
+暂无预执行脚本
+```
+#### 后执行脚本
+```javascript
+暂无后执行脚本
+```
+#### 成功响应示例
+```javascript
+{
+	"code": 0,
+	"message": "success",
+	"data": true
+}
+```
+参数名 | 示例值 | 参数类型 | 参数描述
+--- | --- | --- | ---
+code | 0 | Integer | 响应码
+message | success | String | 响应消息
+data | true | Boolean | 操作结果
+## /moextflow/admin/model/import
+```text
+导入模型文件
+```
+#### 接口状态
+> 已完成
+
+#### 接口URL
+> http://localhost:8085/flowadmin/model/import
+
+#### 请求方式
+> POST
+
+#### Content-Type
+> form-data
+
+#### 请求Body参数
+参数名 | 示例值 | 参数类型 | 是否必填 | 参数描述
+--- | --- | --- | --- | ---
+file | ["D:\\work\\MoextFlow\\moextflow-service\\doc\\moextflow_apipost.json"] | String | 是 | 模型文件，使用模型导出功能导出的二进制文件
+#### 认证方式
+```text
+noauth
+```
+#### 预执行脚本
+```javascript
+暂无预执行脚本
+```
+#### 后执行脚本
+```javascript
+暂无后执行脚本
+```
+#### 成功响应示例
+```javascript
+{
+	"code": 0,
+	"message": "success",
+	"data": true
+}
+```
+参数名 | 示例值 | 参数类型 | 参数描述
+--- | --- | --- | ---
+code | 0 | Integer | 响应码
+message | success | String | 响应消息
+data | true | Boolean | 操作结果
